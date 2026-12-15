@@ -1,0 +1,332 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <style>
+        
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #090914;
+    color: white;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background: #101020;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    color: white;
+}
+
+.logo span, span {
+    color: #a855f7;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    margin-left: 20px;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #c084fc;
+}
+
+.home {
+    min-height: 90vh;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 60px 10%;
+    gap: 40px;
+}
+
+.home-content {
+    max-width: 550px;
+}
+
+.welcome {
+    color: #c084fc;
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+.home h1 {
+    font-size: 55px;
+    margin: 15px 0;
+}
+
+.home h2 {
+    color: #c084fc;
+    margin-bottom: 20px;
+}
+
+.home-content p {
+    line-height: 1.8;
+    color: #ccc;
+    margin-bottom: 25px;
+}
+
+.gradient {
+    background: linear-gradient(
+        90deg, #a855f7, #ec4899
+    );
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.btn, button {
+    display: inline-block;
+    padding: 14px 28px;
+    background: linear-gradient(90deg, #9333ea, #ec4899);
+    color: white;
+    text-decoration: none;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.btn:hover, button:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 25px #a855f7;
+}
+
+.profile {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    padding: 8px;
+    background: linear-gradient(45deg, #9333ea, #ec4899);
+    animation: float 3s infinite ease-in-out;
+}
+
+.circle {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    border-radius: 50%;
+}
+
+.circle img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+@keyframes float {
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+section:not(.home) {
+    padding: 80px 10%;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 35px;
+    margin-bottom: 25px;
+}
+
+section p {
+    line-height: 1.8;
+    color: #ccc;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    background: #17172a;
+    border: 1px solid #9333ea;
+    padding: 30px;
+    width: 220px;
+    border-radius: 15px;
+    transition: .4s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 20px #9333ea;
+}
+
+.card h3 {
+    margin-bottom: 15px;
+    color: #c084fc;
+}
+
+button {
+    margin-top: 20px;
+}
+
+footer {
+    text-align: center;
+    background: #101020;
+    padding: 25px;
+    color: #aaa;
+}
+
+@media(max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0;
+        font-size: 13px;
+    }
+
+    .home {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .home h1 {
+        font-size: 38px;
+    }
+
+    .profile {
+        width: 220px;
+        height: 220px;
+    }
+}
+
+    </style>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h2 class="logo">MY<span>PORTFOLIO.</span></h2>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="home" id="home">
+    <div class="home-content">
+        <p class="welcome">HELLO, WELCOME TO MY WEBSITE</p>
+        <h1>I'm <span class="gradient">Sahibbon Markam</span></h1>
+        <h2>Future Web Developer</h2>
+        <p>
+            I love creating beautiful websites,
+            learning new technologies, and designing
+            creative digital experiences.
+        </p>
+        <a href="#about" class="btn">Explore More</a>
+    </div>
+
+    <div class="profile">
+        <div class="circle">
+            <img src="profile.jpg"
+                 alt="Profile Picture">
+        </div>
+    </div>
+</section>
+
+<section id="about">
+    <h2>About <span>Me</span></h2>
+    <p>
+        Hello! I'm a student who is passionate about
+        technology, programming, and web development.
+        My goal is to become a successful developer.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>My <span>Skills</span></h2>
+    <div class="cards">
+        <div class="card">🌐 HTML</div>
+        <div class="card">🎨 CSS</div>
+        <div class="card">⚡ JavaScript</div>
+        <div class="card">💻 Web Design</div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>My <span>Projects</span></h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Portfolio Website</h3>
+            <p>My personal website design.</p>
+        </div>
+        <div class="card">
+            <h3>Login Page</h3>
+            <p>A modern login page design.</p>
+        </div>
+        <div class="card">
+            <h3>Birthday Website</h3>
+            <p>A creative animated greeting page.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact <span>Me</span></h2>
+    <p>Thank you for visiting my portfolio!</p>
+    <button onclick="sayHello()">Say Hello 👋</button>
+</section>
+
+<footer>
+    <p>© 2026 My Portfolio | All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+<script>
+    
+function sayHello() {
+    alert("Hello! Thank you for visiting my portfolio! 💜");
+}
+
+// Welcome animation
+window.addEventListener("load", function() {
+    console.log("Welcome to My Portfolio!");
+});
+
+// Navigation click effect
+document.querySelectorAll("nav a").forEach(link => {
+    link.addEventListener("click", function() {
+        console.log("You clicked: " + this.textContent);
+    });
+});
+
+</script>
+</body>
+</html>
